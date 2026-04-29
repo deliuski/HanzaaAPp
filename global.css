@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode */
+    --background: 0 0% 98%; /* Үндсэн фон */
+    --foreground: 0 0% 10%; /* Үндсэн текст */
+
+    --card: 0 0% 100%; /* Картны өнгө */
+    --card-foreground: 0 0% 10%;
+
+    /* Updated primary brand color to be deeper and richer */
+    --primary: 180 89% 40%; /* Deeper Teal/Cyan */
+    /* Faded primary token for soft highlights */
+    --alt-primary: 180 70% 88%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 24% 92%;
+    --secondary-foreground: 222 34% 12%;
+
+    --muted: 0 0% 95%; /* Туслах/Идэвхгүй хэсэг */
+    --muted-foreground: 0 0% 45%;
+
+    /* Keep accent aligned with primary to maintain a single brand hue */
+    --accent: 180 89% 48%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Updated destructive color from red to a contrasting on-palette shade */
+    --destructive: 195 100% 35%; /* Deep Turquoise (on-palette) */
+    --destructive-foreground: 0 0% 100%;
+
+    /* Updated ring to match the accent */
+    --ring: 230 85% 18%; /* Deep Sapphire Blue */
+    --success: 142 76% 36%;
+
+    --priority-low: 210 80% 60%;
+    --priority-low-foreground: 0 0% 100%;
+    /* Priority medium tone */
+    --priority-medium: 230 85% 18%; /* Deep Sapphire Blue */
+    --priority-medium-foreground: 0 0% 100%;
+    /* Updated priority-high from red to the serious deep desaturated sapphire */
+    --priority-high: 230 50% 30%; /* Serious Deep Desaturated Sapphire (on-palette) */
+    --priority-high-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%; /* Хүрээ, зураас */
+    --input: 0 0% 90%;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Dark Mode */
+      --background: 0 0% 7%; /* Зураг дээрх шиг гүн саарал */
+      --foreground: 0 0% 95%;
+
+      --card: 0 0% 12%; /* Карт (фон-оосоо арай гэгээлэг) */
+      --card-foreground: 0 0% 95%;
+
+      /* Updated primary color to match light mode for a consistent brand hue */
+      --primary: 180 89% 40%; /* Deeper Teal/Cyan */
+      /* Deepened the alt-primary highlight for dark mode to support overall dark feel */
+      --alt-primary: 180 45% 20%;
+      --primary-foreground: 0 0% 10%;
+
+      --secondary: 223 28% 16%;
+      --secondary-foreground: 0 0% 96%;
+
+      --muted: 0 0% 15%;
+      --muted-foreground: 0 0% 65%;
+
+      --accent: 180 89% 48%;
+      --accent-foreground: 0 0% 95%;
+
+      /* Updated destructive from red to a desaturated on-palette shade */
+      --destructive: 180 50% 30%; /* Desaturated Deep Teal (on-palette) */
+      --destructive-foreground: 0 0% 100%;
+
+      /* Updated ring to match the accent */
+      --ring: 180 89% 48%; /* Vibrant Teal/Cyan */
+      --success: 142 63% 45%;
+
+      --priority-low: 208 84% 66%;
+      --priority-low-foreground: 0 0% 100%;
+      /* Updated priority-medium to the deep sapphire for warning */
+      --priority-medium: 230 85% 18%; /* Deep Sapphire Blue */
+      --priority-medium-foreground: 0 0% 100%;
+      /* Updated priority-high to the serious desaturated deep teal */
+      --priority-high: 180 50% 30%; /* Serious Desaturated Deep Teal (on-palette) */
+      --priority-high-foreground: 0 0% 100%;
+
+      --border: 0 0% 18%;
+      --input: 0 0% 18%;
+    }
+  }
+}
